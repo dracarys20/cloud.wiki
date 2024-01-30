@@ -19,6 +19,9 @@
 5. Select network settings and security group, create one if you need custom.
 ![image5](https://github.com/dracarys20/cloud/assets/56256359/cca8bf0f-a0dc-4fcf-95d5-6522d23723ce)
 
+5.1. edit advanced network config to add one or more NIC
+![image21](https://github.com/dracarys20/cloud/assets/56256359/7a215b43-eb7a-4e7c-bd6e-b5cb9d03376b)
+
 6. Select preferred storages and launch the instance.
 ![image6](https://github.com/dracarys20/cloud/assets/56256359/b4ae4fac-2e90-407d-9158-0f982fd686c9)
 
@@ -46,7 +49,10 @@
 ![image13](https://github.com/dracarys20/cloud/assets/56256359/ab1c5d5b-7a87-40fc-b01a-881a5ad7ca9f)
 
 2. adding script to install and enable httpd
-![image14](https://github.com/dracarys20/cloud/assets/56256359/aa12b1a2-a2c7-40ac-bf81-119a69e3a4ff)
+![image14](https://github.com/dracarys20/cloud/assets/56256359/d64133ab-b89b-428a-bd0b-564210a8b913)
+
+3.system log
+ 
 
 ## d. Recover EC2 instance from a lost SSH Key
 1. Select create image under actions drop-down box
@@ -68,6 +74,25 @@
 ![image20](https://github.com/dracarys20/cloud/assets/56256359/e88c4375-0b77-46a3-acf9-f15a8c08a6b3)
 
 ## e. Take a snapshot, restore it
+![image22](https://github.com/dracarys20/cloud/assets/56256359/2fc6f204-318c-4a5a-8420-d8feb42b2961)
+
+1. Once snapshot created, create a volume out of it.
+![image23](https://github.com/dracarys20/cloud/assets/56256359/ce161301-7811-4439-845e-fc55d625262f)
+
+2. review configs and create volume.
+![image24](https://github.com/dracarys20/cloud/assets/56256359/0885493f-4605-4456-b598-ae2e497c013c)
+
+3. attach the new volume to our instance to restore it.
+![image25](https://github.com/dracarys20/cloud/assets/56256359/9eddb84a-74b3-4e69-be96-9dbbbf684f1b)
+
+4. its attached to the instance
+![image26](https://github.com/dracarys20/cloud/assets/56256359/9015b826-cdf0-48cb-8b68-6cb90dc1153a)
+
+## f. Create a AMI and use it to launch the instance
+Follow the same procedures we performed for d
+
+# VPC
+## a. Create a new VPC
 
 
 
