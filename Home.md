@@ -70,7 +70,7 @@
 3.2 Instance created
 ![image19](https://github.com/dracarys20/cloud/assets/56256359/c43e4ea9-65e6-4159-bad0-820e7abb7832)
 
-3.3 ssh check
+3.3 Ssh check
 ![image20](https://github.com/dracarys20/cloud/assets/56256359/e88c4375-0b77-46a3-acf9-f15a8c08a6b3)
 
 ## e. Take a snapshot, restore it
@@ -79,19 +79,21 @@
 1. Once snapshot created, create a volume out of it.
 ![image23](https://github.com/dracarys20/cloud/assets/56256359/ce161301-7811-4439-845e-fc55d625262f)
 
-2. review configs and create volume.
+2. Review configs and create volume.
 ![image24](https://github.com/dracarys20/cloud/assets/56256359/0885493f-4605-4456-b598-ae2e497c013c)
 
-3. attach the new volume to our instance to restore it.
+3. Attach the new volume to our instance to restore it.
 ![image25](https://github.com/dracarys20/cloud/assets/56256359/9eddb84a-74b3-4e69-be96-9dbbbf684f1b)
 
-4. its attached to the instance
+4. It's attached to the instance
 ![image26](https://github.com/dracarys20/cloud/assets/56256359/9015b826-cdf0-48cb-8b68-6cb90dc1153a)
 
 ## f. Create a AMI and use it to launch the instance
 Follow the same procedures we performed for d
 
-# VPC
+
+# 2. VPC
+
 ## a. Create a new VPC
 
 
